@@ -1,5 +1,3 @@
-# Creating a recipe manually
-
 ## Steps to create a flow recipe
 Create a sparql construct. Use the following template as startingpoint
 ```
